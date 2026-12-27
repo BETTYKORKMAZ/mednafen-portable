@@ -62,3 +62,4 @@ Set your controller mapping per system before your first real session and save i
 Mednafen is the work of its original author and contributors. Mednafen Portable is an independent repackaging; all trademarks and emulated system names belong to their respective owners.
 
 <!-- m:677cf2c2e1 -->
+
